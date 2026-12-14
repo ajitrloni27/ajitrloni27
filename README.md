@@ -2,7 +2,7 @@
 
 
 <h4 align="center">
-Information Science Engineering Student
+I am, Student
 </h4>
 
 <p align="center">
