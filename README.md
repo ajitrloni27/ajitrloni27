@@ -1,8 +1,5 @@
 <h1 align="center">Hey, I'm Ajit</h1>
 
-
-
-
 ## 👨‍💻 About Me
 
 
@@ -11,5 +8,4 @@
 - ☕ Runs on caffeine and curiosity
 
 
----
 </p>
