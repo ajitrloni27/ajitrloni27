@@ -1,14 +1,7 @@
 <h1 align="center">Hey, I'm Ajit</h1>
 
 
-<h4 align="center">
-I am, Student
-</h4>
 
-<p align="center">
-</p>
-
----
 
 ## 👨‍💻 About Me
 
